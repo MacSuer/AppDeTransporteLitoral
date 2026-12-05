@@ -1,0 +1,11 @@
+{
+  "title": "prototipo",
+  "description": "Helps La Paz passengers and visitors find Litoral minibus stops and routes on an interactive map, plan trips, and explore route details without live tracking.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
